@@ -1,0 +1,7 @@
+Adding a level using the mod is simple! 
+
+This mod does all the work in changing the harvest levels of vanilla blocks and tools, as well as adding harvest levels into Tinkers' Construct if it is loaded.
+
+In order to add a vanilla level, use the `addLevel()` method. It takes three parameters, two `String`s and an `int`. The first parameter is a `String`, and is the name of your harvest level. The second parameter is another `String`, which is the modid of the mod. The `int` parameter is the harvest level you wish to add; in order to add it before a vanilla level, you must give the level you wish to add before. For example if you wish your harvest level to replace stone as an iron mining tool, you must pass a value of 1.
+
+For your harvest level to be compatible with Tinkers' Construct, you must use the `addTinkerLevel()` method. It takes four parameters, two `String`s, an `int` and another `String`. The first three parameters are the same as the `addLevel()` method; the name of your harvest level, the modid of your mod and the harvest level you wish to add. The final `String` parameter is the color you wish your harvest level to be in the Tinkers' Construct book. If your harvest level is an existing Tinkers' Construct material, pass the material's text color, else you can pass any color you wish. For example, if you were adding a Copper harvest level, you would pass `TinkerMaterials.copper.getTextColor()`.
