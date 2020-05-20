@@ -1,6 +1,4 @@
-Adding a level using the mod is simple! 
-
-This mod does all the work in changing the harvest levels of vanilla blocks and tools, as well as adding harvest levels into Tinkers' Construct if it is loaded.
+Adding a level using the mod is simple! This mod does all the work in changing the harvest levels of vanilla blocks and tools, as well as adding harvest levels into Tinkers' Construct if it is loaded.
 
 In order to add a vanilla level, use the `addLevel()` method. It takes three parameters, two `String`s and an `int`. The first parameter is a `String`, and is the name of your harvest level. The second parameter is another `String`, which is the modid of the mod. The `int` parameter is the harvest level you wish to add; in order to add it before a vanilla level, you must give the level you wish to add before. For example if you wish your harvest level to replace stone as an iron mining tool, you must pass a value of 1.
 
