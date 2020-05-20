@@ -1,0 +1,3 @@
+The `addLevel()` methods used to add vanilla levels can be placed anywhere before `postInit` in your code, since the harvest levels are added in `postInit`.
+
+However, since mods that wish to add things to Tinkers' Construct are loaded after it, in order to add the harvest levels, you must put the `addTinkerLevel()` methods used to add Tinkers' Construct levels *before* `preInit` in your code. You can do this as you would to use the universal bucket to add a liquid; add your method to add your level/s in a `static { }` or `{ }` block before any of the other code in your `Main` class.
